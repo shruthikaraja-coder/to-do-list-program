@@ -1,0 +1,154 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f2f5fa;
+  color: #26334a;
+}
+
+.header {
+  background: #263b70;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+  font-size: 30px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.dashboard div {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.dashboard h2 {
+  color: #405da8;
+  margin-top: 10px;
+  font-size: 28px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.card h2 {
+  color: #263b70;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+form input {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #ccd3df;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 5px;
+  background: #405da8;
+  color: white;
+  cursor: pointer;
+  margin: 3px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  background: #f5f7fc;
+  border-radius: 7px;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.task-info input {
+  width: 17px;
+  height: 17px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.edit {
+  background: #299b70;
+}
+
+.delete {
+  background: #d94b58;
+}
+
+.cancel {
+  background: #777;
+}
+
+.empty {
+  color: #888;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
